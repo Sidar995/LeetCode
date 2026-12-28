@@ -5,6 +5,10 @@
 - Platform: LeetCode
 - Problem: [View on LeetCode](https://leetcode.com/problems/add-two-integers/)
 - Submitted: December 28, 2026
+- Runtime: 0
+ms
+- Memory: 8.33
+MB
 
 ## Approach
 
