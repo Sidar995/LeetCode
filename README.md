@@ -6,8 +6,8 @@ A record of my data structures and algorithms practice. This repository is autom
 
 ## Progress
 
-- Total problems solved: 2
-- Easy problems: 2
+- Total problems solved: 3
+- Easy problems: 3
 - Medium problems: 0
 - Hard problems: 0
 - Languages used: 2
@@ -17,12 +17,13 @@ A record of my data structures and algorithms practice. This repository is autom
 
 | Problem | Difficulty | Language | Solution | Date |
 |---------|------------|----------|----------|------|
+| [Smallest Even Multiple](easy/smallest-even-multiple/README.md) | Easy | C | [Code](easy/smallest-even-multiple/solution.c) | Dec 28, 2026 |
 | [Add Two Integers](easy/add-two-integers/README.md) | Easy | C | [Code](easy/add-two-integers/solution.c) | Dec 28, 2026 |
 | [Two Sum](easy/two-sum/README.md) | Easy | Java | [Code](easy/two-sum/solution.java) | Jul 17, 2026 |
 
 ## Language Breakdown
 
-- C: 1
+- C: 2
 - Java: 1
 
 ## Topic Progress
