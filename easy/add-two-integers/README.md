@@ -7,7 +7,7 @@
 - Submitted: December 28, 2026
 - Runtime: 0
 ms
-- Memory: 8.33
+- Memory: 8.34
 MB
 
 ## Approach
