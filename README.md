@@ -6,17 +6,18 @@ A record of my data structures and algorithms practice. This repository is autom
 
 ## Progress
 
-- Total problems solved: 5
-- Easy problems: 5
+- Total problems solved: 6
+- Easy problems: 6
 - Medium problems: 0
 - Hard problems: 0
 - Languages used: 2
-- Last submission date: December 28, 2026
+- Last submission date: December 29, 2026
 
 ## Recent Solutions
 
 | Problem | Difficulty | Language | Solution | Date |
 |---------|------------|----------|----------|------|
+| [Fizz Buzz](easy/fizz-buzz/README.md) | Easy | C | [Code](easy/fizz-buzz/solution.c) | Dec 29, 2026 |
 | [Subtract the Product and Sum of Digits of an Integer](easy/subtract-the-product-and-sum-of-digits-of-an-integer/README.md) | Easy | C | [Code](easy/subtract-the-product-and-sum-of-digits-of-an-integer/solution.c) | Dec 28, 2026 |
 | [Number of Steps to Reduce a Number to Zero](easy/number-of-steps-to-reduce-a-number-to-zero/README.md) | Easy | C | [Code](easy/number-of-steps-to-reduce-a-number-to-zero/solution.c) | Dec 28, 2026 |
 | [Smallest Even Multiple](easy/smallest-even-multiple/README.md) | Easy | C | [Code](easy/smallest-even-multiple/solution.c) | Dec 28, 2026 |
@@ -25,7 +26,7 @@ A record of my data structures and algorithms practice. This repository is autom
 
 ## Language Breakdown
 
-- C: 4
+- C: 5
 - Java: 1
 
 ## Topic Progress
