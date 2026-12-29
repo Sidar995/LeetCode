@@ -1,7 +1,7 @@
-# Fizz Buzz
+# Concatenation of Array
 
 - Difficulty: Easy
-- Language: Python
+- Language: C
 - Platform: LeetCode
 - Problem: [View on LeetCode](https://leetcode.com/problems/fizz-buzz/)
 - Submitted: December 29, 2026
