@@ -1,4 +1,4 @@
-# Concatenation of Array
+# Fizz Buzz
 
 - Difficulty: Easy
 - Language: C
