@@ -1,7 +1,7 @@
 # Fizz Buzz
 
 - Difficulty: Easy
-- Language: C
+- Language: Python
 - Platform: LeetCode
 - Problem: [View on LeetCode](https://leetcode.com/problems/fizz-buzz/)
 - Submitted: December 29, 2026
