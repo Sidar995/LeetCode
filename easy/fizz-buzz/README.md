@@ -1,10 +1,14 @@
 # Fizz Buzz
 
 - Difficulty: Easy
-- Language: Python
+- Language: C
 - Platform: LeetCode
 - Problem: [View on LeetCode](https://leetcode.com/problems/fizz-buzz/)
 - Submitted: December 29, 2026
+- Runtime: 2
+ms
+- Memory: 10.86
+MB
 
 ## Approach
 
