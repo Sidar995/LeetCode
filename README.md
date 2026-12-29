@@ -17,7 +17,7 @@ A record of my data structures and algorithms practice. This repository is autom
 
 | Problem | Difficulty | Language | Solution | Date |
 |---------|------------|----------|----------|------|
-| [Concatenation of Array](easy/fizz-buzz/README.md) | Easy | C | [Code](easy/fizz-buzz/solution.c) | Dec 29, 2026 |
+| [Fizz Buzz](easy/fizz-buzz/README.md) | Easy | C | [Code](easy/fizz-buzz/solution.c) | Dec 29, 2026 |
 | [Concatenation of Array](easy/concatenation-of-array/README.md) | Easy | C | [Code](easy/concatenation-of-array/solution.c) | Dec 29, 2026 |
 | [Fizz Buzz](easy/fizz-buzz/README.md) | Easy | Python | [Code](easy/fizz-buzz/solution.py) | Dec 29, 2026 |
 | [Subtract the Product and Sum of Digits of an Integer](easy/subtract-the-product-and-sum-of-digits-of-an-integer/README.md) | Easy | C | [Code](easy/subtract-the-product-and-sum-of-digits-of-an-integer/solution.c) | Dec 28, 2026 |
