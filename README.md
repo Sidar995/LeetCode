@@ -6,17 +6,18 @@ A record of my data structures and algorithms practice. This repository is autom
 
 ## Progress
 
-- Total problems solved: 8
-- Easy problems: 8
+- Total problems solved: 9
+- Easy problems: 9
 - Medium problems: 0
 - Hard problems: 0
 - Languages used: 3
-- Last submission date: December 29, 2026
+- Last submission date: December 30, 2026
 
 ## Recent Solutions
 
 | Problem | Difficulty | Language | Solution | Date |
 |---------|------------|----------|----------|------|
+| [Kth Distinct String in an Array](easy/kth-distinct-string-in-an-array/README.md) | Easy | C | [Code](easy/kth-distinct-string-in-an-array/solution.c) | Dec 30, 2026 |
 | [Fizz Buzz](easy/fizz-buzz/README.md) | Easy | C | [Code](easy/fizz-buzz/solution.c) | Dec 29, 2026 |
 | [Fizz Buzz](easy/fizz-buzz/README.md) | Easy | Python | [Code](easy/fizz-buzz/solution.py) | Dec 29, 2026 |
 | [Concatenation of Array](easy/concatenation-of-array/README.md) | Easy | C | [Code](easy/concatenation-of-array/solution.c) | Dec 29, 2026 |
@@ -28,7 +29,7 @@ A record of my data structures and algorithms practice. This repository is autom
 
 ## Language Breakdown
 
-- C: 6
+- C: 7
 - Java: 1
 - Python: 1
 
